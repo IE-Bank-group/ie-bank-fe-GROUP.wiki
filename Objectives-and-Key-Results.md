@@ -41,6 +41,4 @@ Providing clear and accessible documentation helps both end-users and internal t
 
 * KR 1: Create a complete user manual covering all MVP features and functionalities by the end of the quarter.
 * KR 2: Document 100% of API endpoints, including details on usage, parameters, and response formats, to support developer use and integration.
-* KR 3: Achieve a 90% completion rate for the knowledge base articles on GitHub Wiki, covering product features, known issues, and troubleshooting steps.
-* KR 4: Conduct a training session for internal teams, with at least 90% of participants achieving a minimum score on a follow-up assessment.
-* KR 5: Establish a feedback process for the knowledge base, with a 75% positive feedback rate, to ensure documentation quality and relevance.
+
